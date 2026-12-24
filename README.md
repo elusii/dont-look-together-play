@@ -1,1 +1,5 @@
-# dont-look-together-play
+# DON'T LOOK TOGETHER
+
+Play: https://elusii.github.io/dont-look-together-play/
+
+Build v0.1.6. Generated automatically, do not edit.
