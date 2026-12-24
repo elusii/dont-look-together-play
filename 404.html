@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DON'T LOOK TOGETHER</title>
+<body style="background:#05050c;color:#cde;font:18px sans-serif;text-align:center;padding-top:40vh">
+<p id="m">Loading the latest version...</p>
+<script>
+var root = location.pathname.replace(/builds\/.*$/, "").replace(/[^\/]*$/, "");
+fetch(root + "version.json?t=" + Date.now(), {cache: "no-store"})
+  .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+  .then(function (v) { location.replace(root + "builds/" + v.version + "/" + location.search); })
+  .catch(function () { document.getElementById("m").textContent = "Could not load the game. Check your connection and reload."; });
+</script>
